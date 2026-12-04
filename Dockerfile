@@ -1,4 +1,4 @@
-FROM alpine:3.24.4 AS downloader
+FROM alpine:3.25.0 AS downloader
 
 ARG TARGETARCH
 # renovate: datasource=github-releases depName=openai/codex versioning=regex:^rust-v(?<major>\d+)\.(?<minor>\d+)\.(?<patch>\d+)$
@@ -33,7 +33,7 @@ RUN case "${TARGETARCH:-}" in \
       test -x "/opt/codex/$executable" || exit 1; \
     done
 
-FROM debian:13.7-slim
+FROM debian:13.8-slim
 
 RUN apt-get update \
  && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends \
