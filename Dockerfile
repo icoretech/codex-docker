@@ -2,7 +2,7 @@ FROM alpine:3.25.0 AS downloader
 
 ARG TARGETARCH
 # renovate: datasource=github-releases depName=openai/codex versioning=regex:^rust-v(?<major>\d+)\.(?<minor>\d+)\.(?<patch>\d+)$
-ARG CODEX_RELEASE_TAG=rust-v0.175.0
+ARG CODEX_RELEASE_TAG=rust-v0.176.0
 
 RUN apk add --no-cache ca-certificates curl jq tar
 
