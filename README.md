@@ -31,7 +31,7 @@ Set the image version once:
 
 ```bash
 # renovate: datasource=github-releases depName=openai/codex extractVersion=^rust-v(?<version>.+)$
-CODEX_VERSION=0.177.1
+CODEX_VERSION=0.177.3
 ```
 
 Pull and run Codex:
